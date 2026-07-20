@@ -1,0 +1,5 @@
+replacements:
+  "{text1}": "Text 1"
+  "{number1}":
+    value: 888
+    type: number
