@@ -6,9 +6,11 @@ __pycache__/
 venv/
 *.egg-info/
 .pytest_cache/
+
 input/*
 !input/.gitkeep
 !input/SaR Test.xlsx
+
 output/*
 !output/.gitkeep
 !output/SaR Test.xlsx

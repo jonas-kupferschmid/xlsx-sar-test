@@ -1,5 +1,19 @@
 replacements:
-  "{text1}": "Text 1"
-  "{number1}":
-    value: 888
+  "{logo}":
+    file: assets/logo.png
+    type: image
+    width: 90
+    height: 90
+  "{week_start}":
+    value: "2030-03-03"
+    type: date
+  "{author}": "Jonas"
+  "{downloads_today}":
+    value: 2980
     type: number
+  "{peak_day}": "Wednesday"
+  "{version}": "1.3.3"
+  "{health}":
+    value: 94
+    type: number
+  "{notes}": "If the chart and formatting survived this fill, xlsxedit did its job."
